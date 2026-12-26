@@ -1,29 +1,63 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <link rel="stylesheet" href="style.css">
-        <title>my website</title>
-    </head>
-    <body>
-        <nav>
-            <div class="logo">my site</div>
-            <ul>
-                <li><a href="#">Home</a></li>
-                <li><a href="#">About</a></li>
-                <li><a href="#">services</a></li>
-                <li><a href="#">contact</a></li>
-            </ul>
-        </nav>
-        <div class ="hero"
-        <h1>Welcome to my website</h1>
-        <p>this is more easy when frank is online.</p>
-        <a href="#" class="btn">Get started</a>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .login-form{
+        width: 50%;
+        height: 50%;
+        border: 3px solid black;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: aqua;
+
+    }
+    .input-group{
+        padding: 10px;
+
+    }
+    label{
+        font-size: 1.3em;
+
+    }
+    input{
+        border: 2px;
+        height: 25px;
+        margin: auto;
+    }
+    button{
+        height: 30px;
+        width: 100%;
+        margin-bottom: 20px;
+        &:hover{
+            background-color: blue;
+
+        }
+    }
+</style>
+<body>
+
+  <div class="container">
+    <div class="login-form">
+        <form action="ined.php">
+            <h1>Welcome back</h1>
+
+            <div class="input-group"id="usn">
+                <label for="username">username</label>
+                <input type="text"id="username" required placeholder="enter your username">
+            </div>
+            <div class="input-group"id="psw">
+               <label for ="password">password</label> 
+               <input type="password"id="password" required placeholder="enter your password">
+            </div>
+            <button id="btn">sign in</button>
+
+        </form>
     </div>
-    <div class="hero">
-        <div class="card"><h3>services 1</h3><p>write about your services here.</p></div>
-        <div class="card"><h3>services 2</h3><p>write about your cvs here.</p></div>
-        <div class="card"><h3>services 3</h3><P>write about your job marketing here.</P></div>
-    </div>
-    <footer>@ willington`s website-all rights reserved</footer>
-    </body>
+  </div>  
+</body>
 </html>
